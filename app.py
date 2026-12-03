@@ -1,5 +1,5 @@
 """
-"Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · App de Jessica Vergara, Luisa Alba, Juana Portela y Karol Ruiz"
+Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · App de Jessica Vergara, Luisa Alba, Juana Portela y Karol Ruiz
 
 Pestañas: Inicio, Explicar, Quiz, Comparar y Preguntar.
 Los servicios están en tutor.py; el temario, en temario.py; las reglas fijas, en reglas.py;
